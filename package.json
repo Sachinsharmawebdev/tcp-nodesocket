@@ -1,0 +1,29 @@
+{
+  "name": "tcp-nodesocket",
+  "version": "1.0.0",
+  "description": "High-performance actor-based socket engine for Node.js with native C++ addon support",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "client.js",
+    "src/",
+    "examples/",
+    "DOCUMENTATION.md"
+  ],
+  "scripts": {
+    "build": "node-gyp rebuild",
+    "test": "node examples/chat-server.js",
+    "example:server": "node examples/chat-server.js",
+    "example:client": "node examples/chat-client.js"
+  },
+  "keywords": ["socket", "actor", "performance", "native", "tcp", "server"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-addon-api": "^7.0.0"
+  },
+  "devDependencies": {
+    "node-gyp": "^10.0.0"
+  },
+  "gypfile": true
+}
